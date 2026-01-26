@@ -1,0 +1,4 @@
+C:\Files\Modified-Vigenere-implementation-main\Lab1\x64\Debug\Lab1.vcxproj.AssemblyReference.cache
+C:\Files\Modified-Vigenere-implementation-main\Lab1\x64\Debug\Lab1.Form1.resources
+C:\Files\Modified-Vigenere-implementation-main\Lab1\x64\Debug\Lab1.vcxproj.GenerateResource.cache
+C:\Files\Modified-Vigenere-implementation-main\Lab1\x64\Debug\Lab1.vcxproj.Up2Date
